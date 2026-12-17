@@ -1,0 +1,75 @@
+{
+  "username": "SourasishG",
+  "name": "Sourasish Ghosh",
+  "accent": "#d7ff3c",
+  "roles": ["Full-Stack Developer", "Interactive 3D Web", "Applied AI"],
+  "chips": ["@SourasishG", "open to internships"],
+  "headlines": [
+    "I build full-stack web apps, 3D scenes & AI tools.",
+    "Featured: MedBuddy, Office Aid & Pokémon Atlas 3D.",
+    "B.Tech CSE '27 · shipping end-to-end digital products."
+  ],
+  "about": "Computer Science undergrad in Kolkata building full-stack products with Next.js, React, Node.js, PostgreSQL, Three.js, and practical AI workflows.",
+  "now": "shipping Next.js apps, Three.js scenes & Gemini AI workflows.",
+  "links": [
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "my-portfolio-s7ven.vercel.app",
+      "url": "https://my-portfolio-s7ven.vercel.app/"
+    },
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/sourasish-ghosh07",
+      "url": "https://www.linkedin.com/in/sourasish-ghosh07/"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@SourasishG",
+      "url": "https://github.com/SourasishG"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "MedBuddy-Medicine-Expiry-Refill-Tracker",
+      "description": "Privacy-first medicine expiry, refill & adherence tracker PWA with Three.js.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    },
+    {
+      "repo": "Web-Based-Office-Automation-Platform-With-AI-Chatbot",
+      "description": "Full-stack workplace platform with 8+ modules and a Gemini AI copilot.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "Pokemon-Atlas-3D",
+      "description": "Interactive 3D holographic Pokédex and squad studio built with Three.js.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "support-ticket-dashboard",
+      "description": "AI-triaged support ticket queue with live SLA tracking and URL-synced filters.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    }
+  ],
+  "tools": [
+    "ts",
+    "js",
+    "py",
+    "react",
+    "nextjs",
+    "nodejs",
+    "tailwind",
+    "postgres",
+    "supabase",
+    "prisma",
+    "threejs",
+    "pytorch"
+  ]
+}
